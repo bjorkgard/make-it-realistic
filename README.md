@@ -34,7 +34,6 @@ Then upload the file `make-it-realistic.txt` along with this prompt.
 
 1. Send the **starting prompt** and save the generated `index.html`.
 2. Send the **realism prompt** with `make-it-realistic.txt` attached.
-3. Repeat step 2, up to 100 times, and compare each version to the last.
 
 ## 📁 Files
 
